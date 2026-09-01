@@ -34,6 +34,22 @@ The dashboard covers key areas of financial analysis:
 5. **Insights**  
    Key observations and recommendations based on the analysis
 
+   
+## Dashboard Screenshots
+### 1. KPI Scorecard
+![KPI Scorecard](01-KPI-Scorecard.png)
+
+### 2. Profitability
+![Profitability](02-Profitability.png)
+
+### 3. Balance Sheet
+![Balance Sheet](03-Balance-Sheet.png)
+
+### 4. Cash Flow
+![Cash Flow](04-Cash-Flow.png)
+
+### 5. Insights
+![Insights](05-Insights.png)
 
 ## Data Source
 Financial data was extracted from Yahoo Finance using the `yfinance` library for Apple (AAPL), covering multiple years of annual and quarterly statements (Income Statement, Balance Sheet, and Cash Flow Statement).
