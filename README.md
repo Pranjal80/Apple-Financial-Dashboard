@@ -1,14 +1,39 @@
 # Apple Financial Performance Dashboard
+End-to-end financial analysis project for **Apple Inc. (AAPL)** using Python and Microsoft Fabric (Power BI).
 
-End-to-end financial analysis project for Apple (AAPL) using Python + Power BI.
 
-## What this project contains
-- Data extraction using `yfinance`
-- Data cleaning and transformation
-- Power BI ready dataset
-- Interactive financial dashboard (to be added)
+## Project Overview
+This project demonstrates a complete workflow of extracting, cleaning, modeling, and visualizing financial data to evaluate a company’s performance from a data analyst’s perspective.
+The dashboard covers key areas of financial analysis:
+- Profitability
+- Growth
+- Liquidity & Balance Sheet strength
+- Cash Flow generation
+- Key Insights & Recommendations
 
-## Files
-- `apple_data.py` → Script to download raw financial data
-- `Apple_Financials.xlsx` → Raw data from Yahoo Finance
-- `Apple_Financials_Clean_PowerBI.xlsx` → Clean long-format data for Power BI
+
+## Tools & Technologies
+- **Python** (`yfinance`, `pandas`) – Data extraction and cleaning
+- **Microsoft Fabric / Power BI** – Data modeling and interactive dashboard
+- **GitHub** – Version control and project documentation
+
+
+## Dashboard Pages
+1. **KPI Scorecard**  
+   Executive-level view of key financial metrics (Revenue, Gross Profit, Operating Income, Net Income, EBIT, EBITDA, Margins)
+
+2. **Profitability**  
+   Revenue vs Net Income trends, Margin analysis (Gross, Operating, Net), and waterfall breakdown
+
+3. **Balance Sheet**  
+   Total Assets, Total Debt, and related trends
+
+4. **Cash Flow**  
+   Operating Cash Flow, Free Cash Flow trends, and Cash Flow breakdown
+
+5. **Insights**  
+   Key observations and recommendations based on the analysis
+
+
+## Data Source
+Financial data was extracted from Yahoo Finance using the `yfinance` library for Apple (AAPL), covering multiple years of annual and quarterly statements (Income Statement, Balance Sheet, and Cash Flow Statement).
